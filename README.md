@@ -286,10 +286,4 @@ This provides a clean ranked view of customer performance for business stakehold
 B.Tech Computer Science Engineering  
 MERN Stack Developer | SQL Developer | Data Analytics Enthusiast
 
-## Project Status
 
-Completed
-
----
-
-If you found this project useful, feel free to give it a star ⭐
